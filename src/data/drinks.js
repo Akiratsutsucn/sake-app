@@ -1,0 +1,31 @@
+export const DRINK_CATEGORIES = {
+  beer: '啤酒类',
+  baijiu: '白酒类',
+  wine: '葡萄酒类',
+  huangjiu: '黄酒类',
+  sake: '清酒类',
+  soju: '韩国烧酒',
+  spirit: '洋酒类',
+}
+
+export const PRESET_DRINKS = [
+  { id: 'beer', name: '啤酒', emoji: '🍺', category: 'beer', abv: 4, volume: 500, unit: '瓶', abvUnit: '%' },
+  { id: 'baijiu', name: '白酒', emoji: '🥃', category: 'baijiu', abv: 52, volume: 500, unit: '瓶', abvUnit: '°' },
+  { id: 'wine', name: '红酒', emoji: '🍷', category: 'wine', abv: 13, volume: 750, unit: '瓶', abvUnit: '%' },
+  { id: 'huangjiu', name: '黄酒', emoji: '🍶', category: 'huangjiu', abv: 14, volume: 500, unit: '瓶', abvUnit: '%' },
+  { id: 'sake', name: '清酒', emoji: '🍶', category: 'sake', abv: 15, volume: 300, unit: '瓶', abvUnit: '%' },
+  { id: 'tsingtao', name: '青岛啤酒', emoji: '🍺', category: 'beer', abv: 4, volume: 500, unit: '瓶', abvUnit: '%' },
+  { id: 'snow', name: '雪花啤酒', emoji: '🍺', category: 'beer', abv: 3.3, volume: 500, unit: '瓶', abvUnit: '%' },
+  { id: 'budweiser', name: '百威', emoji: '🍺', category: 'beer', abv: 5, volume: 500, unit: '瓶', abvUnit: '%' },
+  { id: 'maotai', name: '茅台', emoji: '🥃', category: 'baijiu', abv: 53, volume: 500, unit: '瓶', abvUnit: '°' },
+  { id: 'wuliangye', name: '五粮液', emoji: '🥃', category: 'baijiu', abv: 52, volume: 500, unit: '瓶', abvUnit: '°' },
+  { id: 'jiangxiaobai', name: '江小白', emoji: '🥃', category: 'baijiu', abv: 40, volume: 100, unit: '瓶', abvUnit: '°' },
+  { id: 'niulanshan', name: '牛栏山', emoji: '🥃', category: 'baijiu', abv: 42, volume: 500, unit: '瓶', abvUnit: '°' },
+  { id: 'erguotou', name: '二锅头', emoji: '🥃', category: 'baijiu', abv: 56, volume: 500, unit: '瓶', abvUnit: '°' },
+  { id: 'jinro', name: '真露', emoji: '🍸', category: 'soju', abv: 16.5, volume: 360, unit: '瓶', abvUnit: '%' },
+  { id: 'chamisul', name: '初饮初乐', emoji: '🍸', category: 'soju', abv: 12, volume: 360, unit: '瓶', abvUnit: '%' },
+  { id: 'whisky', name: '威士忌', emoji: '🥃', category: 'spirit', abv: 40, volume: 700, unit: '瓶', abvUnit: '%' },
+  { id: 'vodka', name: '伏特加', emoji: '🍸', category: 'spirit', abv: 40, volume: 700, unit: '瓶', abvUnit: '%' },
+  { id: 'rum', name: '朗姆酒', emoji: '🍹', category: 'spirit', abv: 40, volume: 700, unit: '瓶', abvUnit: '%' },
+  { id: 'gin', name: '金酒', emoji: '🍸', category: 'spirit', abv: 40, volume: 700, unit: '瓶', abvUnit: '%' },
+]
